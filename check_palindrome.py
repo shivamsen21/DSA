@@ -1,10 +1,23 @@
-n = 1234
+# n = 1234
 
-num = n
-result = 0
+# num = n
+# result = 0
 
-while num > 0:
-    last_digit = num % 10 
-    result = result * 10 + last_digit
-    num = num // 10
-print( n == result)
+# while num > 0:
+#     last_digit = num % 10 
+#     result = result * 10 + last_digit
+#     num = num // 10
+# print( n == result)
+
+
+# using function
+def is_palindrome(n):
+    num = n
+    result = 0
+    while num > 0:
+        last_digit = num % 10
+        result = result * 10 + last_digit
+        num = num // 10
+    return n == result
+
+print(is_palindrome(1234))
