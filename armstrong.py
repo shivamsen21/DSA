@@ -17,7 +17,9 @@ def is_armstrong(n):
     
     while num > 0:
         last_digit = num % 10
-        tatal = tatal + (last(digit ** nod))
+        total = total + (last_digit ** nod)
         num //= 10
     return total == n
+
+print(is_armstrong(153))
     
