@@ -21,6 +21,7 @@
     
 ## Optimal solution
 from math import sqrt
+
 num = 36
 result = [ ]
 for i in range (1 ,int (sqrt(num))+1):
@@ -28,6 +29,7 @@ for i in range (1 ,int (sqrt(num))+1):
         result.append(i)
         if num // i != i:
             result.append(num//i)
-result.sort()  
+result.sort() 
+ 
 print(result)
     
