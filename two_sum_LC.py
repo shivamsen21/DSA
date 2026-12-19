@@ -12,3 +12,15 @@
 
 
 ### optimized solution
+def twoSum(nums, target):
+    seen = {}
+
+    for i in range(len(nums)):
+        remaining = target - nums[i]
+
+        if remaining in seen:
+            return [seen[remaining], i]
+
+        seen[nums[i]] = i
+
+print(twoSum([2, 7, 11, 15], 9))
